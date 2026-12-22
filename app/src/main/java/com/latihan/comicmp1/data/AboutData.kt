@@ -12,13 +12,13 @@ object AboutData {
             name = "Fatih Firdaus",
             nim = "241351132",
             role = "Teknik Informatika • STT. Wastukancana Purwakarta",
-            photoResId = R.drawable.photo_member_placeholder
+            photoResId = R.drawable.fatih
         ),
         TeamMember(
             name = "Fadjar Buwana",
             nim = "241351130",
             role = "Teknik Informatika • STT. Wastukancana Purwakarta",
-            photoResId = R.drawable.photo_member_placeholder
+            photoResId = R.drawable.fadjar
         )
     )
 }
