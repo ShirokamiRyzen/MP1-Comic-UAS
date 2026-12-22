@@ -1,0 +1,35 @@
+<resources>
+    <string name="app_name">Comic MP1</string>
+    <string name="splash_subtitle">Katalog Komik Komiku</string>
+    <string name="splash_footer">Mobile Programming I • IF23251</string>
+
+    <string name="title_main">Katalog Komik</string>
+    <string name="subtitle_main">12 Komik Populer Komiku</string>
+    <string name="title_detail">Detail Komik</string>
+    <string name="title_about">Tentang Kami</string>
+
+    <string name="menu_about">About</string>
+    <string name="action_share_label">Bagikan Komik</string>
+
+    <string name="section_info">Informasi Komik</string>
+    <string name="section_synopsis">Sinopsis</string>
+    <string name="section_members">Anggota Kelompok</string>
+
+    <string name="label_indonesian_title">Judul Indonesia</string>
+    <string name="label_author">Penulis / Kreator</string>
+    <string name="label_genre">Genre / Konsep</string>
+    <string name="label_chapters">Total Chapter</string>
+    <string name="label_age_rating">Rating Usia</string>
+    <string name="label_source">Sumber Data</string>
+    <string name="source_komiku">Komiku (stream.debian.web.id)</string>
+
+    <string name="about_course_info">Mobile Programming I (IF23251)\nSTT. Wastukancana Purwakarta</string>
+    <string name="about_description">Aplikasi Katalog Komik berbasis Material 3 yang menampilkan daftar komik populer dari Komiku lengkap dengan detail informasi, sinopsis, dan fitur berbagi.</string>
+
+    <string name="cd_comic_cover">Sampul komik %1$s</string>
+    <string name="cd_app_logo">Logo aplikasi Comic MP1</string>
+    <string name="cd_member_photo">Foto anggota %1$s</string>
+
+    <string name="share_chooser_title">Bagikan komik melalui</string>
+    <string name="share_message_format">Rekomendasi Komik: %1$s (%2$s)\nPenulis: %3$s\nGenre: %4$s\nStatus: %5$s (%6$s)\n\nSinopsis:\n%7$s</string>
+</resources>

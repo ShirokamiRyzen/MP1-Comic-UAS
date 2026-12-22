@@ -1,0 +1,35 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+    <!-- Outer soft badge -->
+    <path
+        android:fillColor="#26FFFFFF"
+        android:pathData="M60,8A52,52 0,1 1,60 112A52,52 0,1 1,60 8Z" />
+    <!-- Comic book body -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M32,30C32,26.69 34.69,24 38,24H82C85.31,24 88,26.69 88,30V88C88,91.31 85.31,94 82,94H38C34.69,94 32,91.31 32,88V30Z" />
+    <!-- Spine -->
+    <path
+        android:fillColor="#FF6F00"
+        android:pathData="M32,30C32,26.69 34.69,24 38,24H44V94H38C34.69,94 32,91.31 32,88V30Z" />
+    <!-- Comic panels -->
+    <path
+        android:fillColor="#E8ECFA"
+        android:pathData="M50,32H80V54H50Z" />
+    <path
+        android:fillColor="#3949AB"
+        android:pathData="M50,58H64V84H50Z" />
+    <path
+        android:fillColor="#FF8F00"
+        android:pathData="M68,58H80V70H68Z" />
+    <path
+        android:fillColor="#283593"
+        android:pathData="M68,74H80V84H68Z" />
+    <!-- Speech bubble accent -->
+    <path
+        android:fillColor="#FF6F00"
+        android:pathData="M56,37H74C75.1,37 76,37.9 76,39V46C76,47.1 75.1,48 74,48H63L58,52V48H56C54.9,48 54,47.1 54,46V39C54,37.9 54.9,37 56,37Z" />
+</vector>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="status_ongoing_text">#86E8BA</color>
+    <color name="status_ongoing_bg">#123D2B</color>
+    <color name="status_tamat_text">#D8C6FF</color>
+    <color name="status_tamat_bg">#322159</color>
+</resources>
